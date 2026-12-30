@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pet Saúde Clima — Visão Geral</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#0C4E78',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E3F1FA',
+        'light-on-primary-container': '#072F4A',
+        'light-secondary': '#1685B8',
+        'light-on-secondary': '#05141F',
+        'light-background': '#F4F8FB',
+        'light-on-background': '#0A291E',
+        'light-sidebar': '#FFFFFF',
+        'light-on-sidebar': '#0A291E',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#0A291E',
+        'light-surface-variant': '#EEF4F8',
+        'light-on-surface-variant': '#3D554B',
+        'light-muted-text': '#496359',
+        'light-outline': '#DCE6EE',
+        'light-outline-variant': '#CDDCE8',
+        'light-success': '#2E7D32',
+        'light-on-success': '#FFFFFF',
+        'light-success-container': '#D8F0D2',
+        'light-on-success-container': '#0A291E',
+        'light-warning': '#B45309',
+        'light-on-warning': '#FFFFFF',
+        'light-warning-container': '#FEF3C7',
+        'light-on-warning-container': '#451A03',
+        'light-error': '#C81E2B',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FDE8EA',
+        'light-on-error-container': '#5C0B12',
+        'dark-primary': '#4DB5E6',
+        'dark-on-primary': '#062538',
+        'dark-primary-container': '#12344D',
+        'dark-on-primary-container': '#CFEBFB',
+        'dark-secondary': '#1685B8',
+        'dark-on-secondary': '#03141F',
+        'dark-background': '#0E1722',
+        'dark-on-background': '#F0F6FA',
+        'dark-sidebar': '#131E2B',
+        'dark-on-sidebar': '#F0F6FA',
+        'dark-surface': '#182536',
+        'dark-on-surface': '#F0F6FA',
+        'dark-surface-variant': '#131E2B',
+        'dark-on-surface-variant': '#9AB0C4',
+        'dark-muted-text': '#9AB0C4',
+        'dark-outline': '#26384D',
+        'dark-outline-variant': '#1F2E40',
+        'dark-success': '#52B765',
+        'dark-on-success': '#05210B',
+        'dark-success-container': '#163322',
+        'dark-on-success-container': '#B9F0C0',
+        'dark-warning': '#F59E0B',
+        'dark-on-warning': '#2B1100',
+        'dark-warning-container': '#38250A',
+        'dark-on-warning-container': '#FDE68A',
+        'dark-error': '#F05B67',
+        'dark-on-error': '#3B060B',
+        'dark-error-container': '#3D171E',
+        'dark-on-error-container': '#FFD8DC',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '20px',
+        'section': '24px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@600;700;800&amp;family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  </head>
+  <body class="bg-light-background dark:bg-dark-background text-light-on-background dark:text-dark-on-background font-body transition-colors duration-state-change ease-state-change">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

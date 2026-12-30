@@ -1,0 +1,137 @@
+
+/** @type {import('tailwindcss').Config} */
+export default {
+  darkMode: 'class',
+
+  content: [
+    './index.html',
+    './src/**/*.{js,jsx}',
+  ],
+
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#B4233A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#FFEDEC',
+        'light-on-primary-container': '#40000B',
+        'light-secondary': '#D94B5B',
+        'light-on-secondary': '#111318',
+        'light-background': '#F5F6F8',
+        'light-on-background': '#20242B',
+        'light-sidebar': '#FFFFFF',
+        'light-on-sidebar': '#20242B',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#20242B',
+        'light-surface-variant': '#F5F6F8',
+        'light-on-surface-variant': '#5B5E67',
+        'light-muted-text': '#5B5E67',
+        'light-outline': '#E7E9ED',
+        'light-outline-variant': '#DFE2EC',
+        'light-success': '#15803D',
+        'light-on-success': '#FFFFFF',
+        'light-success-container': '#ECFDF3',
+        'light-on-success-container': '#003916',
+        'light-warning': '#B45309',
+        'light-on-warning': '#FFFFFF',
+        'light-warning-container': '#FEF3C7',
+        'light-on-warning-container': '#532200',
+        'light-error': '#B4233A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFEDEC',
+        'light-on-error-container': '#40000B',
+
+        'dark-primary': '#EF6475',
+        'dark-on-primary': '#40000B',
+        'dark-primary-container': '#3B1820',
+        'dark-on-primary-container': '#FFDADA',
+        'dark-secondary': '#D94B5B',
+        'dark-on-secondary': '#111318',
+        'dark-background': '#14171D',
+        'dark-on-background': '#F3F4F6',
+        'dark-sidebar': '#191D25',
+        'dark-on-sidebar': '#F3F4F6',
+        'dark-surface': '#20252F',
+        'dark-on-surface': '#F3F4F6',
+        'dark-surface-variant': '#191D25',
+        'dark-on-surface-variant': '#A0A7B4',
+        'dark-muted-text': '#A0A7B4',
+        'dark-outline': '#303642',
+        'dark-outline-variant': '#282D37',
+        'dark-success': '#41A35B',
+        'dark-on-success': '#00210A',
+        'dark-success-container': '#142E1E',
+        'dark-on-success-container': '#95F8A7',
+        'dark-warning': '#F59E0B',
+        'dark-on-warning': '#331200',
+        'dark-warning-container': '#33220B',
+        'dark-on-warning-container': '#FFDBCA',
+        'dark-error': '#EF6475',
+        'dark-on-error': '#40000B',
+        'dark-error-container': '#3B1820',
+        'dark-on-error-container': '#FFDADA',
+      },
+
+      borderRadius: {
+        sm: '4px',
+        DEFAULT: '8px',
+        md: '10px',
+        lg: '12px',
+        xl: '16px',
+        full: '9999px',
+      },
+
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '20px',
+        section: '24px',
+        'page-margin': '24px',
+      },
+
+      fontFamily: {
+        display: ['Manrope', 'sans-serif'],
+        headline: ['Manrope', 'sans-serif'],
+        title: ['Inter', 'sans-serif'],
+        body: ['Inter', 'sans-serif'],
+        label: ['Inter', 'sans-serif'],
+        mono: ['Source Code Pro', 'monospace'],
+      },
+
+      fontSize: {
+        'display-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px' }],
+        'body-sm': ['13px', { lineHeight: '18px' }],
+        'label-lg': ['13px', { lineHeight: '18px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', fontWeight: '500' }],
+      },
+
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+
+  plugins: [],
+};
